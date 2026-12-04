@@ -5,9 +5,9 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 ## Features
 - **Open-top sliding sleeve** with `2.5 mm` clearance so cardboard boxes drop in smoothly.
 - **Swooping front cutout** with retaining side tabs and an `18 mm` front lip so bags/gloves pull out cleanly without tipping the box.
-- **4× `60 × 10 × 3 mm` neodymium bar magnet pockets** on the back face (`60.5 × 10.5 × 2.6 mm`), leaving each magnet **`0.4 mm` proud** for flush fridge contact over a `3.0 mm` solid plastic backing (`5.6 mm` total back wall).
+- **`60 × 10 × 3 mm` neodymium bar magnet pockets** on the back face (`60.5 × 10.5 × 2.6 mm`) with **45° support-free top chamfers**: **6 pockets (`3 rows × 2 cols`)** on large/tall presets (`box_h >= 127 mm`) and **4 pockets (`2 × 2`)** on smaller presets, leaving each magnet **`0.4 mm` proud** for flush fridge contact over a `3.0 mm` solid plastic backing (`5.6 mm` total back wall).
 - **Support-free pointed-top honeycomb cutouts** on both side walls and the bottom floor (`14 mm` flat-to-flat, `3 mm` ribs) to reduce filament and weight.
-- **Prusa MK4S 2-piece split + bowtie keys** for boxes wider than `245 mm`: splits cleanly at `X = 0` through a solid `24 mm` center rib with 2 blind bottom bowtie pockets (`3.0 mm` deep from the inside over a `1.0 mm` solid bottom shelf so keys can't fall through) and 1 recessed back-wall bowtie pocket (`3.0 mm` deep).
+- **Prusa MK4S 2-piece split + 5 bowtie keys** for boxes wider than `245 mm`: splits cleanly at `X = 0` through a solid `24 mm` center rib with **2 blind bottom bowtie pockets** (`20 × 12 mm`, `3.0 mm` deep from the inside over a `1.0 mm` solid bottom shelf so keys can't fall through) and **3 larger recessed back-wall bowtie pockets** (`32 × 18 mm`, `11 mm` neck, `3.0 mm` deep).
 
 ---
 
@@ -15,15 +15,15 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 
 | Preset | `box_w` × `box_d` × `box_h` (mm) | Outer Size (mm) | Print Mode (MK4S) | Export File(s) |
 | :--- | :---: | :---: | :---: | :--- |
-| **Ziploc Gallon (34 bags)** | `285 × 77 × 127` | `293.5 × 88.1 × 130.0` | 2-Piece Split | `exports/ziploc_gallon_left.3mf`, `exports/ziploc_gallon_right.3mf` + 3× `bowtie_key_print_3x.3mf` |
-| **Ziploc Half Gallon (40 bags)** | `288 × 76 × 127` | `296.5 × 87.1 × 130.0` | 2-Piece Split | `exports/ziploc_half_gallon_left.3mf`, `exports/ziploc_half_gallon_right.3mf` + 3× `bowtie_key_print_3x.3mf` |
-| **Kirkland Signature Nitrile Exam Gloves (200 gloves)** | `243 × 81 × 128` | `251.5 × 92.1 × 131.0` | 2-Piece Split | `exports/kirkland_nitrile_gloves_left.3mf`, `exports/kirkland_nitrile_gloves_right.3mf` + 3× `bowtie_key_print_3x.3mf` |
-| **Kirkland Signature Freezer Quart Plus (44 bags)** | `222 × 77 × 90` | `230.5 × 88.1 × 93.0` | Single Piece | `exports/kirkland_freezer_quart_plus.3mf` |
-| **Winco Snack (50 bags)** | `178 × 65 × 77` | `186.5 × 76.1 × 80.0` | Single Piece | `exports/winco_snack.3mf` |
-| **Winco Square Snack (100 bags)** | `139 × 77 × 77` | `147.5 × 88.1 × 80.0` | Single Piece | `exports/winco_square_snack.3mf` |
-| **Kirkland Signature Gallon Plus (unconfirmed)** | `315 × 82 × 127` | `323.5 × 93.1 × 130.0` | 2-Piece Split | `exports/kirkland_gallon_plus_unconfirmed_left.3mf`, `exports/kirkland_gallon_plus_unconfirmed_right.3mf` + 3× `bowtie_key_print_3x.3mf` |
-| **Ziploc Quart (unconfirmed)** | `198 × 76 × 90` | `206.5 × 87.1 × 93.0` | Single Piece | `exports/ziploc_quart_unconfirmed.3mf` |
-| **Ziploc Sandwich (unconfirmed)** | `185 × 76 × 77` | `193.5 × 87.1 × 80.0` | Single Piece | `exports/ziploc_sandwich_unconfirmed.3mf` |
+| **Ziploc Gallon (34 bags)** | `285 × 77 × 127` | `293.5 × 88.1 × 131.0` | 2-Piece Split (6 magnets) | `exports/ziploc_gallon_left.3mf`, `exports/ziploc_gallon_right.3mf` + 2× `bowtie_key_print_2x.3mf` + 3× `back_bowtie_key_print_3x.3mf` |
+| **Ziploc Half Gallon (40 bags)** | `288 × 76 × 127` | `296.5 × 87.1 × 131.0` | 2-Piece Split (6 magnets) | `exports/ziploc_half_gallon_left.3mf`, `exports/ziploc_half_gallon_right.3mf` + 2× `bowtie_key_print_2x.3mf` + 3× `back_bowtie_key_print_3x.3mf` |
+| **Kirkland Signature Nitrile Exam Gloves (200 gloves)** | `243 × 81 × 128` | `251.5 × 92.1 × 132.0` | 2-Piece Split (6 magnets) | `exports/kirkland_nitrile_gloves_left.3mf`, `exports/kirkland_nitrile_gloves_right.3mf` + 2× `bowtie_key_print_2x.3mf` + 3× `back_bowtie_key_print_3x.3mf` |
+| **Kirkland Signature Freezer Quart Plus (44 bags)** | `222 × 77 × 90` | `230.5 × 88.1 × 94.0` | Single Piece (4 magnets) | `exports/kirkland_freezer_quart_plus.3mf` |
+| **Winco Snack (50 bags)** | `178 × 65 × 77` | `186.5 × 76.1 × 81.0` | Single Piece (4 magnets) | `exports/winco_snack.3mf` |
+| **Winco Square Snack (100 bags)** | `139 × 77 × 77` | `147.5 × 88.1 × 81.0` | Single Piece (4 magnets) | `exports/winco_square_snack.3mf` |
+| **Kirkland Signature Gallon Plus (unconfirmed)** | `315 × 82 × 127` | `323.5 × 93.1 × 131.0` | 2-Piece Split (6 magnets) | `exports/kirkland_gallon_plus_unconfirmed_left.3mf`, `exports/kirkland_gallon_plus_unconfirmed_right.3mf` + 2× `bowtie_key_print_2x.3mf` + 3× `back_bowtie_key_print_3x.3mf` |
+| **Ziploc Quart (unconfirmed)** | `198 × 76 × 90` | `206.5 × 87.1 × 94.0` | Single Piece (4 magnets) | `exports/ziploc_quart_unconfirmed.3mf` |
+| **Ziploc Sandwich (unconfirmed)** | `185 × 76 × 77` | `193.5 × 87.1 × 81.0` | Single Piece (4 magnets) | `exports/ziploc_sandwich_unconfirmed.3mf` |
 
 ---
 
@@ -35,9 +35,9 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 - **Perimeters / Infill:** `3–4 perimeters`, `15–20% Gyroid` infill.
 
 ## Assembly & Magnet Installation
-1. **2-Piece Split Holders:** Dry-fit `Holder_L` and `Holder_R` with the 3 `BowtieKey` pieces—drop the 2 bottom keys in from the **inside** of the holder (they rest on the `1.0 mm` solid floor shelf and sit flush with the inner floor) and press the 1 back key into the rear recess. Apply CA glue (superglue) or 2-part epoxy to the seam and pockets, press the 3 keys in flush, and let cure flat on a table.
-2. **Magnets:** Glue four **`60 × 10 × 3 mm` neodymium bar magnets** into the 4 back recesses using epoxy or gel CA glue.
-3. **Fridge Scratch Protection:** Place a strip of thin electrical tape, vinyl tape, or painter's tape over the exposed `0.4 mm` proud magnet faces—this protects your fridge's paint/stainless finish and adds extra friction against downward sliding.
+1. **2-Piece Split Holders:** Dry-fit `Holder_L` and `Holder_R` with the 5 keys—drop the 2 smaller `BowtieKey` pieces (`20 × 12 mm`) into the blind pockets from the **inside** of the holder (they rest on the `1.0 mm` solid floor shelf and sit flush with the inner floor) and press the 3 larger `BackBowtieKey` pieces (`32 × 18 mm`) into the 3 rear recesses. Apply CA glue (superglue) or 2-part epoxy to the seam and pockets, press the keys in flush, and let cure flat on a table.
+2. **Magnets:** Glue **`60 × 10 × 3 mm` neodymium bar magnets** into the back recesses (6 magnets for large/tall boxes, 4 for smaller boxes) using epoxy or gel CA glue.
+3. **High-Friction / Scratch Protection (Recommended for Heavy Boxes):** Place thin (~0.5 mm) non-abrasive **CatTongue grip tape** strips on the back wall between the magnet columns—this dramatically increases shear friction on painted fridge steel and prevents sliding even with heavy boxes (like a 908 g box of gloves).
 
 ---
 
