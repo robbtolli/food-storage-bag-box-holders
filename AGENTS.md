@@ -11,7 +11,7 @@ Guidance for AI coding/CAD agents working in this repository.
 ## Hardware & Print Constraints
 - **Printer:** Prusa MK4S with MMU3 (`250 × 210 × 220 mm` build volume, `0.4 mm` nozzle).
 - **Magnets:** `60 × 10 × 3 mm` neodymium bar magnets (`mag_rows = 3` → **6 pockets** `3 rows × 2 cols` on large/tall presets with `box_h >= 127 mm`; `mag_rows = 2` → **4 pockets** `2 × 2` on smaller presets).
-  - Pockets are `60.5 × 10.5 × 2.6 mm` so magnets sit **`0.4 mm` proud** for flush fridge contact over a `3.0 mm` solid backing (`back_wall_t = 5.6 mm`).
+  - Pockets are `60.5 × 10.5 × 2.85 mm` (`mag_recess_depth = 2.85 mm + mag_pad_t`, with `mag_pad_t = 0.0 mm` for 5-minute epoxy) so magnets sit **flush** (`~0.15 mm` epoxy bondline) for flat grip-tape coverage over a `3.0 mm` solid backing (`back_wall_t = 5.85 mm`).
   - Top ceiling of every magnet pocket has a **45° chamfer** (`mag_recess_depth - 0.05`, patterned inside `RectangularPattern1` from `Chamfer1`) so all pockets print **100% support-free** while keeping the full `10.5 mm` magnet seat below.
 - **2-Piece Split Rule:** Any holder with `outer_w > 245 mm` (`box_w > 236.5 mm`) is split at `YZ` (`X = 0`) into `Holder_L` and `Holder_R`, joined by 5 bowtie keys (`0.15 mm` per-side clearance):
   - **2 blind bottom bowtie pockets** (`20 × 12 mm`, `7 mm` neck, `3.0 mm` deep from the inside of the `4.0 mm` floor, leaving a `1.0 mm` solid retaining shelf underneath so keys cannot fall through) → `BowtieKey` (`bowtie_key_print_2x.3mf`).

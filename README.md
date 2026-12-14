@@ -5,7 +5,7 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 ## Features
 - **Open-top sliding sleeve** with `2.5 mm` clearance so cardboard boxes drop in smoothly.
 - **Swooping front cutout** with retaining side tabs and an `18 mm` front lip so bags/gloves pull out cleanly without tipping the box.
-- **`60 × 10 × 3 mm` neodymium bar magnet pockets** on the back face (`60.5 × 10.5 × 2.6 mm`) with **45° support-free top chamfers**: **6 pockets (`3 rows × 2 cols`)** on large/tall presets (`box_h >= 127 mm`) and **4 pockets (`2 × 2`)** on smaller presets, leaving each magnet **`0.4 mm` proud** for flush fridge contact over a `3.0 mm` solid plastic backing (`5.6 mm` total back wall).
+- **`60 × 10 × 3 mm` neodymium bar magnet pockets** on the back face (`60.5 × 10.5 × 2.85 mm`, `mag_pad_t = 0.0 mm` for 5-minute epoxy) with **45° support-free top chamfers**: **6 pockets (`3 rows × 2 cols`)** on large/tall presets (`box_h >= 127 mm`) and **4 pockets (`2 × 2`)** on smaller presets, leaving each magnet **flush** with the back wall (`~0.15 mm` epoxy bondline) for flat grip-tape coverage over a `3.0 mm` solid plastic backing (`5.85 mm` total back wall).
 - **Support-free pointed-top honeycomb cutouts** on both side walls and the bottom floor (`14 mm` flat-to-flat, `3 mm` ribs) to reduce filament and weight.
 - **Prusa MK4S 2-piece split + 5 bowtie keys** for boxes wider than `245 mm`: splits cleanly at `X = 0` through a solid `24 mm` center rib with **2 blind bottom bowtie pockets** (`20 × 12 mm`, `3.0 mm` deep from the inside over a `1.0 mm` solid bottom shelf so keys can't fall through) and **3 larger recessed back-wall bowtie pockets** (`32 × 18 mm`, `11 mm` neck, `3.0 mm` deep).
 
@@ -44,6 +44,6 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 ## Customizing in SolidCraft
 Open `ziploc_holder.sc` in SolidCraft and edit the user parameters:
 - **Box size:** `box_w`, `box_d`, `box_h`, `clearance` (`2.5 mm`)
-- **Magnets:** `mag_len` (`60 mm`), `mag_w` (`10 mm`), `mag_fit` (`0.5 mm`), `mag_recess_depth` (`2.6 mm`)
+- **Magnets:** `mag_len` (`60 mm`), `mag_w` (`10 mm`), `mag_fit` (`0.5 mm`), `mag_pad_t` (`0.0 mm`), `mag_recess_depth` (`2.85 mm + mag_pad_t = 2.85 mm`)
 - **Honeycomb:** `hex_d` (`14 mm`), `hex_rib` (`3 mm`), `hex_border` (`7 mm`)
 - **Single-piece export:** Roll the SolidCraft timeline back to just before `BotBowtieSketch` (feature 28) to export the unified `Holder` body without the center split or bowtie pockets.
