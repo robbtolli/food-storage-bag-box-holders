@@ -47,6 +47,6 @@ Guidance for AI coding/CAD agents working in this repository.
 | Kirkland Signature Freezer Quart Plus (44 bags) | `222 × 77 × 90` | Single Piece |
 | Winco Snack (50 bags) | `178 × 65 × 77` | Single Piece |
 | Winco Square Snack (100 bags) | `139 × 77 × 77` | Single Piece |
-| Kirkland Signature Gallon Plus (unconfirmed) | `315 × 82 × 127` | 2-Piece Split |
+| Kirkland Signature Gallon Plus | `328 × 74 × 78` | 2-Piece Split (4 magnets, 2 back bowties) |
 | Ziploc Quart (unconfirmed) | `198 × 76 × 90` | Single Piece |
 | Ziploc Sandwich (unconfirmed) | `185 × 76 × 77` | Single Piece |
