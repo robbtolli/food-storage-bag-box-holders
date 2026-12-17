@@ -1,5 +1,7 @@
 # Parametric Fridge-Mounted Ziploc & Kirkland Box Holders
 
+![Parametric Ziploc & Kirkland Box Holder](images/ziploc_holder.png)
+
 A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) and ready-to-slice `.3mf` exports for horizontal fridge-mounted Ziploc, Kirkland Signature, and Winco bag/glove box holders—sized for the **Prusa MK4S** (`250 × 210 × 220 mm`).
 
 ## Features
@@ -42,8 +44,21 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 ---
 
 ## Customizing in SolidCraft
-Open `ziploc_holder.sc` in SolidCraft and edit the user parameters:
+Open `ziploc_holder.sc` in SolidCraft:
+
+### Selecting a Preset
+All 9 box presets are built into the **Configurations** table in `ziploc_holder.sc`:
+- Open the **Configurations** panel and activate any preset row to switch `box_w`, `box_d`, `box_h`, `mag_rows`, `back_bowtie_rows`, and single-piece vs. 2-piece split mode automatically.
+
+### Adding a New Preset
+1. In the **Configurations** table, add a new row (or duplicate a similar preset).
+2. Set `box_w`, `box_d`, and `box_h` to your box's dimensions.
+3. Set `mag_rows` (`3` for tall boxes with `box_h >= 127 mm`, `2` for shorter boxes) and `back_bowtie_rows` (`3` for tall split boxes, `2` for shorter split boxes).
+4. Set the 6 split/bowtie feature columns (`BotBowtieBlindPockets`, `Extrude1`, `RectangularPattern2`, `Split_YZ`, `BowtieKeyFeature`, `Extrude2`) to **suppressed** for single-piece boxes (`box_w <= 236.5 mm`), or **unsuppressed** for 2-piece split boxes (`box_w > 236.5 mm`).
+
+### Editing Parameters Directly
+You can also edit user parameters directly in the **Parameters** panel:
 - **Box size:** `box_w`, `box_d`, `box_h`, `clearance` (`2.5 mm`)
 - **Magnets:** `mag_len` (`60 mm`), `mag_w` (`10 mm`), `mag_fit` (`0.5 mm`), `mag_pad_t` (`0.0 mm`), `mag_recess_depth` (`2.85 mm + mag_pad_t = 2.85 mm`)
 - **Honeycomb:** `hex_d` (`14 mm`), `hex_rib` (`3 mm`), `hex_border` (`7 mm`)
-- **Single-piece export:** Roll the SolidCraft timeline back to just before `BotBowtieSketch` (feature 28) to export the unified `Holder` body without the center split or bowtie pockets.
+- **Manual single-piece export:** If not using a single-piece Configuration row, roll the SolidCraft timeline back to `BotLHexBPattern` (just before `BotBowtieBlindSketch`) to export the unified `Holder_R` body without the center split or bowtie pockets.
