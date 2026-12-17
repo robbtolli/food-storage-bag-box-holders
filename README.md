@@ -23,7 +23,7 @@ A fully parametric SolidCraft CAD design ([ziploc_holder.sc](ziploc_holder.sc)) 
 | **Winco Square Snack (100 bags)** | `139 × 77 × 77` | `147.5 × 88.1 × 81.0` | Single Piece (4 magnets) | `exports/winco_square_snack.3mf` |
 | **Kirkland Signature Gallon Plus** | `328 × 74 × 78` | `336.5 × 85.35 × 82.0` | 2-Piece Split (4 magnets, 2 back bowties) | `exports/kirkland_gallon_plus_left.3mf`, `exports/kirkland_gallon_plus_right.3mf` + 2× `bowtie_key_print_2x.3mf` + 2× `back_bowtie_key_print_3x.3mf` |
 | **Ziploc Quart (unconfirmed)** | `198 × 76 × 90` | `206.5 × 87.1 × 94.0` | Single Piece (4 magnets) | `exports/ziploc_quart_unconfirmed.3mf` |
-| **Ziploc Sandwich (unconfirmed)** | `185 × 76 × 77` | `193.5 × 87.1 × 81.0` | Single Piece (4 magnets) | `exports/ziploc_sandwich_unconfirmed.3mf` |
+| **Ziploc Sandwich** | `196 × 76 × 128` | `204.5 × 87.35 × 132.0` | Single Piece (6 magnets) | `exports/ziploc_sandwich.3mf` |
 
 ---
 

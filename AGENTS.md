@@ -49,4 +49,4 @@ Guidance for AI coding/CAD agents working in this repository.
 | Winco Square Snack (100 bags) | `139 × 77 × 77` | Single Piece |
 | Kirkland Signature Gallon Plus | `328 × 74 × 78` | 2-Piece Split (4 magnets, 2 back bowties) |
 | Ziploc Quart (unconfirmed) | `198 × 76 × 90` | Single Piece |
-| Ziploc Sandwich (unconfirmed) | `185 × 76 × 77` | Single Piece |
+| Ziploc Sandwich | `196 × 76 × 128` | Single Piece (6 magnets) |
